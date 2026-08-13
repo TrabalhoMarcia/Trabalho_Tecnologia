@@ -1,0 +1,20 @@
+/* ==========================================================================
+   EDUCORE — DASHBOARD
+   Estilos específicos desta página. Componentes de lista/estatística
+   compartilhados com outras páginas vivem em css/global.css.
+   ========================================================================== */
+
+.dash-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+.dash-hero h2 { font-size: 1.7rem; margin-bottom: 4px; }
+.dash-hero p { color: var(--text-secondary); font-size: 0.95rem; }
+.dash-hero__date { font-size: 0.84rem; color: var(--text-muted); background: var(--bg-surface); border: 1px solid var(--border-color); padding: 8px 14px; border-radius: var(--radius-pill); text-transform: capitalize; }
+
+.dash-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; }
+.dash-col-main, .dash-col-side { min-width: 0; } 
+
+.dash-chart { padding-top: 6px; }
+.dash-chart svg { width: 100%; height: auto; overflow: visible; }
+
+@media (max-width: 1080px) {
+  .dash-grid { grid-template-columns: 1fr; }
+}

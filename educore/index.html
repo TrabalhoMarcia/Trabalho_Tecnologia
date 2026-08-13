@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDUCORE — Entrar</title>
+<meta name="description" content="Acesse a EDUCORE, sua plataforma de aprendizagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body class="login-body">
+
+<div class="login-layout">
+  <!-- Painel visual -->
+  <section class="login-visual" aria-hidden="true">
+    <div class="login-visual__brand">
+      <span class="brand__mark">
+        <svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3 28 9v14L16 29 4 23V9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M16 3v26M4 9l12 6 12-6M4 23l12-6 12 6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" opacity="0.6"/></svg>
+      </span>
+      <span class="brand__text">EDUCORE</span>
+    </div>
+
+    <div class="login-visual__content">
+      <h2>Trabalho de Tecnologia e Processos.</h2> 
+      <p>INTEGRANTES: Karen, Julia, Mariane, Eduarda, Gabriel.</p>
+
+      <div class="login-illustration">
+        <svg viewBox="0 0 420 220" width="100%" role="img" aria-label="Ilustração de um ambiente de estudos digital">
+          <rect x="40" y="30" width="220" height="150" rx="14" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="60" y="52" width="100" height="10" rx="5" fill="rgba(255,255,255,0.5)"/>
+          <rect x="60" y="72" width="160" height="8" rx="4" fill="rgba(255,255,255,0.25)"/>
+          <rect x="60" y="90" width="140" height="8" rx="4" fill="rgba(255,255,255,0.25)"/>
+          <rect x="60" y="112" width="70" height="40" rx="8" fill="rgba(255,255,255,0.18)"/>
+          <rect x="140" y="112" width="70" height="40" rx="8" fill="rgba(255,255,255,0.18)"/>
+          <circle cx="320" cy="60" r="46" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)"/>
+          <path d="M300 60l14 14 26-30" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="270" y="130" width="130" height="70" rx="12" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.25)"/>
+          <rect x="286" y="146" width="98" height="8" rx="4" fill="rgba(255,255,255,0.4)"/>
+          <rect x="286" y="162" width="70" height="8" rx="4" fill="rgba(255,255,255,0.25)"/>
+          <rect x="286" y="178" width="50" height="8" rx="4" fill="rgba(255,255,255,0.25)"/>
+        </svg>
+      </div>
+
+      <div class="login-visual__stats">
+        <div><strong>10</strong><span>Disciplinas ativas</span></div>
+        <div><strong>96%</strong><span>Frequência média</span></div>
+        <div><strong>24/7</strong><span>Acesso aos materiais</span></div>
+      </div>
+    </div> 
+
+    <p class="login-visual__footer">© 2026 EDUCORE — Plataforma de Aprendizagem</p>
+  </section>
+
+  <!-- Painel do formulário -->
+  <section class="login-form-panel">
+    <div class="login-form-wrap">
+      <div class="brand--mobile">
+        <span class="brand__mark">
+          <svg viewBox="0 0 32 32" width="28" height="28"><path d="M16 3 28 9v14L16 29 4 23V9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand__text">EDUCORE</span>
+      </div>
+
+      <div class="login-role-switch" role="tablist" aria-label="Tipo de acesso">
+        <button type="button" class="is-active" id="role-aluno" role="tab" aria-selected="true">
+          <i class="fa-solid fa-user-graduate" aria-hidden="true"></i> Entrar como aluno
+        </button>
+        <button type="button" id="role-professor" role="tab" aria-selected="false">
+          <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> Entrar como professor
+        </button>
+      </div>
+
+      <h1>Bem-vindo de volta</h1>
+      <p class="login-sub">Acesse sua conta para continuar seus estudos.</p>
+
+      <form id="login-form" novalidate>
+        <div class="field" id="field-email">
+          <label for="email">E-mail</label>
+          <input class="field-input" type="email" id="email" name="email" placeholder="seunome@escola.com" value="colegioguararapes@gmail.com" autocomplete="username" required>
+          <span class="field-error">Informe um e-mail válido.</span>
+        </div>
+
+        <div class="field" id="field-senha">
+          <label for="senha">Senha</label>
+          <div class="password-field">
+            <input class="field-input" type="password" id="senha" name="senha" placeholder="Digite sua senha" value="educore123" autocomplete="current-password" required>
+            <button type="button" class="password-toggle" id="toggle-senha" aria-label="Mostrar senha" aria-pressed="false">
+              <i class="fa-solid fa-eye" aria-hidden="true"></i>
+            </button>
+          </div>
+          <span class="field-error">A senha deve ter ao menos 6 caracteres.</span>
+        </div>
+
+        <div class="login-form-row">
+          <label class="checkbox-row">
+            <input type="checkbox" id="lembrar" checked>
+            Lembrar de mim
+          </label>
+          <a href="#" id="esqueci-senha">Esqueci minha senha</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="login-submit">
+          <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
+          <span>Entrar</span>
+        </button>
+
+        <div class="login-demo-hint">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Ambiente de demonstração: qualquer e-mail e senha com 6+ caracteres funcionam para acessar a plataforma.</span>
+        </div>
+      </form>
+
+      <p class="login-support">Precisa de ajuda? <a href="#" id="link-suporte">Fale com o suporte</a></p>
+    </div>
+  </section>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Início — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <section class="dash-hero">
+        <div>
+          <h2 id="saudacao">Olá! 👋</h2>
+          <p>Veja como está seu progresso hoje.</p>
+        </div>
+        <div class="dash-hero__date" id="dash-data"></div>
+      </section>
+
+      <section class="dash-stats" id="dash-stats" aria-label="Meu desempenho"></section>
+
+      <div class="dash-grid">
+        <section class="card card__pad dash-col-main">
+          <div class="dash-section-header">
+            <h3><i class="fa-solid fa-list-check" aria-hidden="true"></i> Próximas atividades</h3>
+            <a href="atividades.html" class="dash-link">Ver todas <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div id="dash-atividades" class="dash-list"></div>
+        </section>
+
+        <section class="card card__pad dash-col-side">
+          <div class="dash-section-header">
+            <h3><i class="fa-solid fa-chalkboard" aria-hidden="true"></i> Próximas aulas</h3>
+            <a href="calendario.html" class="dash-link">Calendário <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div id="dash-aulas" class="dash-list"></div>
+        </section>
+
+        <section class="card card__pad dash-col-main">
+          <div class="dash-section-header">
+            <h3><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Evolução das notas</h3>
+            <span class="dash-link dash-link--muted">Últimos 6 meses</span>
+          </div>
+          <div id="dash-chart" class="dash-chart" role="img" aria-label="Gráfico de evolução das notas ao longo dos últimos meses"></div>
+        </section> 
+
+        <section class="card card__pad dash-col-side">
+          <div class="dash-section-header">
+            <h3><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i> Continue estudando</h3>
+          </div>
+          <div id="dash-materiais" class="dash-materials"></div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

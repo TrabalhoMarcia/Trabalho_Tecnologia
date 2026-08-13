@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atividades — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/atividades.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">Acompanhamento</span>
+          <h2>Atividades</h2>
+          <p>Acompanhe suas entregas, prazos e status de correção.</p>
+        </div>
+      </div>
+
+      <div class="tabs" id="status-tabs" role="tablist">
+        <button type="button" class="is-active" data-status="todas" role="tab" aria-selected="true">Todas</button>
+        <button type="button" data-status="pendente" role="tab" aria-selected="false">Pendentes</button>
+        <button type="button" data-status="em-andamento" role="tab" aria-selected="false">Em andamento</button>
+        <button type="button" data-status="concluida" role="tab" aria-selected="false">Concluídas</button>
+        <button type="button" data-status="atrasada" role="tab" aria-selected="false">Atrasadas</button>
+      </div> 
+
+      <div class="atv-filters">
+        <select class="field-input" id="filter-disciplina" aria-label="Filtrar por disciplina">
+          <option value="">Todas as disciplinas</option>
+        </select>
+        <select class="field-input" id="filter-data" aria-label="Filtrar por prazo">
+          <option value="">Qualquer prazo</option>
+          <option value="7">Próximos 7 dias</option>
+          <option value="30">Próximos 30 dias</option>
+          <option value="passado">Prazos anteriores</option>
+        </select>
+        <button class="btn btn-ghost btn-sm" id="clear-filters" type="button"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Limpar filtros</button>
+      </div>
+
+      <div id="atv-list" class="atv-list"></div>
+      <div id="atv-empty" hidden></div>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/atividades.js"></script>
+</body>
+</html>

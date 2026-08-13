@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disciplina — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/disciplinas.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <a href="disciplinas.html" class="dash-link" style="margin-bottom:16px; display:inline-flex;"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar para disciplinas</a>
+
+      <section class="disc-hero card card__pad" id="disc-hero"></section>
+
+      <div class="tabs" id="disc-tabs" role="tablist">
+        <button type="button" class="is-active" data-tab="visao" role="tab" aria-selected="true">Visão geral</button>
+        <button type="button" data-tab="aulas" role="tab" aria-selected="false">Aulas</button>
+        <button type="button" data-tab="atividades" role="tab" aria-selected="false">Atividades</button>
+        <button type="button" data-tab="materiais" role="tab" aria-selected="false">Materiais</button>
+        <button type="button" data-tab="notas" role="tab" aria-selected="false">Notas</button>
+      </div>
+
+      <section id="tab-visao" class="tab-panel"></section> 
+      <section id="tab-aulas" class="tab-panel" hidden></section>
+      <section id="tab-atividades" class="tab-panel" hidden></section>
+      <section id="tab-materiais" class="tab-panel" hidden></section>
+      <section id="tab-notas" class="tab-panel" hidden></section>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/disciplina.js"></script>
+</body>
+</html>

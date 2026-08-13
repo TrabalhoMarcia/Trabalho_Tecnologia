@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu perfil — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/perfil.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">Conta</span>
+          <h2>Meu perfil</h2>
+          <p>Gerencie suas informações pessoais, preferências e segurança.</p>
+        </div>
+      </div>
+
+      <section class="card card__pad perfil-hero" id="perfil-hero"></section>
+
+      <div class="tabs" id="perfil-tabs" role="tablist">
+        <button type="button" class="is-active" data-tab="info" role="tab" aria-selected="true">Informações pessoais</button>
+        <button type="button" data-tab="preferencias" role="tab" aria-selected="false">Preferências</button>
+        <button type="button" data-tab="seguranca" role="tab" aria-selected="false">Segurança</button>
+        <button type="button" data-tab="notificacoes" role="tab" aria-selected="false">Notificações</button>
+      </div>
+
+      <section id="tab-info" class="tab-panel card card__pad"></section>
+      <section id="tab-preferencias" class="tab-panel card card__pad" hidden></section>
+      <section id="tab-seguranca" class="tab-panel card card__pad" hidden></section>
+      <section id="tab-notificacoes" class="tab-panel card card__pad" hidden></section>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/perfil.js"></script>
+</body>
+</html>
+ 

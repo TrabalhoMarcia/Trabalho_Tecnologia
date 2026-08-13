@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disciplinas — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/disciplinas.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">Ambiente de aprendizagem</span>
+          <h2>Minhas disciplinas</h2>
+          <p>Acompanhe o progresso e acesse o conteúdo de cada disciplina.</p>
+        </div> 
+        <div class="disc-toolbar">
+          <div class="disc-search">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" id="disc-search-input" placeholder="Buscar disciplina ou professor..." aria-label="Buscar disciplina">
+          </div>
+          <select class="field-input disc-sort" id="disc-sort" aria-label="Ordenar disciplinas">
+            <option value="nome">Ordenar por nome</option>
+            <option value="progresso">Ordenar por progresso</option>
+            <option value="pendencias">Ordenar por pendências</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="disc-grid" id="disc-grid"></div>
+      <div id="disc-empty" hidden></div>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/disciplinas.js"></script>
+</body>
+</html>

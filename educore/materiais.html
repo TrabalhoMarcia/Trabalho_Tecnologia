@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Materiais — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/materiais.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">Biblioteca digital</span>
+          <h2>Materiais</h2>
+          <p>Apostilas, vídeos, apresentações e outros conteúdos das suas disciplinas.</p>
+        </div>
+      </div>
+
+      <div class="mat-toolbar">
+        <div class="disc-search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input type="search" id="mat-search" placeholder="Buscar por título ou disciplina..." aria-label="Buscar material">
+        </div>
+        <select class="field-input" id="mat-filter-disciplina" aria-label="Filtrar por disciplina">
+          <option value="">Todas as disciplinas</option>
+        </select>
+      </div>
+ 
+      <div class="tabs" id="mat-tabs" role="tablist">
+        <button type="button" class="is-active" data-tipo="" role="tab" aria-selected="true">Todos</button>
+        <button type="button" data-tipo="pdf" role="tab" aria-selected="false">PDFs</button>
+        <button type="button" data-tipo="video" role="tab" aria-selected="false">Vídeos</button>
+        <button type="button" data-tipo="apresentacao" role="tab" aria-selected="false">Apresentações</button>
+        <button type="button" data-tipo="exercicio" role="tab" aria-selected="false">Exercícios</button>
+        <button type="button" data-tipo="livro" role="tab" aria-selected="false">Livros</button>
+        <button type="button" data-tipo="link" role="tab" aria-selected="false">Links</button>
+      </div>
+
+      <div class="mat-grid" id="mat-grid"></div>
+      <div id="mat-empty" hidden></div>
+
+    </main>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/materiais.js"></script>
+</body>
+</html>

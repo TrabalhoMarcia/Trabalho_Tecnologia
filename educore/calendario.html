@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendário — EDUCORE</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/calendario.css">
+</head>
+<body>
+<div class="app-shell" id="app">
+  <div class="main" id="main-content">
+    <main class="main__content">
+
+      <div class="page-header">
+        <div>
+          <span class="eyebrow">Organização</span>
+          <h2>Calendário</h2>
+          <p>Visualize aulas, provas, trabalhos e eventos escolares.</p>
+        </div>
+      </div>
+ 
+      <div class="cal-legend">
+        <span><i class="cal-dot" style="background:var(--color-primary)"></i> Aula</span>
+        <span><i class="cal-dot" style="background:var(--color-danger)"></i> Prova</span>
+        <span><i class="cal-dot" style="background:var(--color-warning)"></i> Trabalho</span>
+        <span><i class="cal-dot" style="background:var(--color-info)"></i> Atividade</span>
+        <span><i class="cal-dot" style="background:var(--color-purple)"></i> Evento escolar</span>
+      </div>
+
+      <div class="cal-layout">
+        <section class="card card__pad cal-main">
+          <div class="cal-toolbar">
+            <button class="btn btn-secondary btn-sm" id="cal-prev" aria-label="Mês anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <h3 id="cal-month-label"></h3>
+            <button class="btn btn-secondary btn-sm" id="cal-next" aria-label="Próximo mês"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+            <button class="btn btn-outline btn-sm" id="cal-today" style="margin-left:auto;">Hoje</button>
+          </div>
+          <div class="cal-weekdays" id="cal-weekdays"></div>
+          <div class="cal-grid" id="cal-grid"></div>
+        </section>
+
+        <aside class="card card__pad cal-side">
+          <h3 style="margin-bottom:14px; font-size:0.98rem;"><i class="fa-solid fa-list" aria-hidden="true"></i> Próximos eventos</h3>
+          <div id="cal-upcoming" class="dash-list"></div>
+        </aside>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<div id="event-modal-host"></div>
+
+<script src="js/data.js"></script>
+<script src="js/global.js"></script>
+<script src="js/calendario.js"></script>
+</body>
+</html>

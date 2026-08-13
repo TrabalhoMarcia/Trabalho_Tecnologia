@@ -1,0 +1,59 @@
+/* ==========================================================================
+   EDUCORE — DISCIPLINAS
+   ========================================================================== */
+
+.disc-toolbar { display: flex; gap: 10px; flex-wrap: wrap; }
+.disc-search {
+  display: flex; align-items: center; gap: 10px; background: var(--bg-surface);
+  border: 1px solid var(--border-color-strong); border-radius: var(--radius-pill);
+  padding: 10px 16px; min-width: 260px;
+} 
+.disc-search i { color: var(--text-muted); font-size: 0.85rem; }
+.disc-search input { border: 0; background: none; outline: none; width: 100%; font-size: 0.87rem; }
+.disc-sort { width: auto; border-radius: var(--radius-pill); padding: 10px 16px; }
+
+.disc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+
+.disc-card { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.disc-card__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.disc-card__icon { width: 50px; height: 50px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
+.disc-card__pending { flex-shrink: 0; }
+.disc-card__name { font-size: 1.06rem; margin-bottom: 3px; }
+.disc-card__teacher { font-size: 0.82rem; color: var(--text-secondary); display: flex; align-items: center; gap: 6px; }
+.disc-card__teacher i { font-size: 0.72rem; color: var(--text-muted); }
+
+.disc-card__progress-row { display: flex; align-items: center; justify-content: space-between; font-size: 0.76rem; color: var(--text-secondary); margin-bottom: 6px; }
+.disc-card__progress-row strong { color: var(--text-primary); }
+
+.disc-card__footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 4px; }
+.disc-card__footer .btn { flex: 1; }
+
+/* ---------- Página individual da disciplina ---------- */
+.disc-hero { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 22px; }
+.disc-hero__icon { width: 68px; height: 68px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 1.7rem; flex-shrink: 0; }
+.disc-hero__info { flex: 1; min-width: 220px; }
+.disc-hero__info h2 { font-size: 1.4rem; margin-bottom: 4px; }
+.disc-hero__info p.disc-hero__teacher { font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 8px; }
+.disc-hero__info p.disc-hero__desc { font-size: 0.86rem; color: var(--text-secondary); max-width: 560px; }
+.disc-hero__progress { min-width: 180px; }
+.disc-hero__progress-label { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 6px; }
+.disc-hero__progress-label strong { color: var(--text-primary); }
+
+.tab-panel-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 18px; }
+@media (max-width: 900px) { .tab-panel-grid { grid-template-columns: 1fr; } }
+
+.overview-block { margin-bottom: 18px; }
+.overview-block h3 { font-size: 0.98rem; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.overview-block h3 i { color: var(--color-primary); font-size: 0.88rem; }
+
+.timeline { position: relative; padding-left: 24px; }
+.timeline::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px; background: var(--border-color); }
+.timeline-item { position: relative; padding-bottom: 20px; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item::before { content: ""; position: absolute; left: -24px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: var(--color-primary); border: 2px solid var(--bg-surface); box-shadow: 0 0 0 2px var(--color-primary); }
+.timeline-item__date { font-size: 0.72rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; }
+.timeline-item__title { font-size: 0.88rem; font-weight: 600; margin-top: 3px; }
+.timeline-item__meta { font-size: 0.78rem; color: var(--text-secondary); margin-top: 2px; }
+
+.grade-mini-table th, .grade-mini-table td { padding: 10px 8px; text-align: left; font-size: 0.83rem; border-bottom: 1px solid var(--border-color); }
+.grade-mini-table th { color: var(--text-muted); font-weight: 600; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; }

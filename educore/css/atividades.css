@@ -1,0 +1,84 @@
+/* ==========================================================================
+   EDUCORE — ATIVIDADES
+   ========================================================================== */
+
+.atv-filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; align-items: center; }
+.atv-filters select { width: auto; min-width: 190px; }
+
+.atv-list { display: flex; flex-direction: column; gap: 12px; }
+ 
+.atv-card {
+  display: flex; align-items: center; gap: 16px; padding: 16px 18px;
+  background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg);
+  transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+}
+.atv-card:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); border-color: var(--border-color-strong); }
+.atv-card__icon { width: 46px; height: 46px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0; }
+.atv-card__body { flex: 1; min-width: 0; }
+.atv-card__title { font-weight: 600; font-size: 0.94rem; }
+.atv-card__meta { font-size: 0.79rem; color: var(--text-secondary); margin-top: 4px; display: flex; gap: 12px; flex-wrap: wrap; }
+.atv-card__meta span { display: inline-flex; align-items: center; gap: 5px; }
+.atv-card__meta i { font-size: 0.72rem; color: var(--text-muted); }
+.atv-card__aside { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.atv-card__value { text-align: right; font-size: 0.76rem; color: var(--text-muted); }
+.atv-card__value strong { display: block; font-size: 0.94rem; color: var(--text-primary); font-family: var(--font-mono); }
+
+@media (max-width: 640px) {
+  .atv-card { flex-wrap: wrap; }
+  .atv-card__aside { width: 100%; justify-content: space-between; }
+}
+
+/* ---------- Página individual da atividade ---------- */
+.atv-hero { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; justify-content: space-between; margin-bottom: 20px; }
+.atv-hero__main { display: flex; gap: 16px; }
+.atv-hero__icon { width: 56px; height: 56px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+.atv-hero__title { font-size: 1.3rem; margin-bottom: 6px; }
+.atv-hero__meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.83rem; color: var(--text-secondary); }
+.atv-hero__meta span { display: inline-flex; align-items: center; gap: 6px; }
+.atv-hero__meta i { color: var(--text-muted); font-size: 0.75rem; }
+.atv-hero__actions { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+
+.atv-desc { margin-bottom: 20px; }
+.atv-desc p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; }
+
+.atv-files { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.atv-file { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border: 1px solid var(--border-color); border-radius: var(--radius-md); font-size: 0.85rem; }
+.atv-file i { color: var(--color-primary); }
+.atv-file__name { flex: 1; font-weight: 500; }
+.atv-file__size { color: var(--text-muted); font-size: 0.78rem; }
+
+.question-card { margin-bottom: 16px; }
+.question-card__head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.question-number { width: 28px; height: 28px; border-radius: 50%; background: var(--color-primary-100); color: var(--color-primary); font-weight: 700; font-size: 0.78rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.question-card__enunciado { font-size: 0.92rem; font-weight: 500; line-height: 1.5; }
+
+.option-list { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.option-item {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px;
+  border: 1px solid var(--border-color-strong); border-radius: var(--radius-md);
+  cursor: pointer; transition: border-color var(--transition), background var(--transition);
+}
+.option-item:hover { border-color: var(--color-primary); background: var(--color-primary-100); }
+.option-item input { width: 17px; height: 17px; accent-color: var(--color-primary); flex-shrink: 0; }
+.option-item:has(input:checked) { border-color: var(--color-primary); background: var(--color-primary-100); }
+.option-item.is-selected { border-color: var(--color-primary); background: var(--color-primary-100); }
+.option-item.is-correct { border-color: var(--color-success); background: var(--color-success-bg); }
+.option-item.is-incorrect { border-color: var(--color-danger); background: var(--color-danger-bg); }
+
+.vf-options { display: flex; gap: 10px; margin-top: 14px; }
+.vf-options label { flex: 1; text-align: center; padding: 12px; border: 1px solid var(--border-color-strong); border-radius: var(--radius-md); font-weight: 600; font-size: 0.86rem; cursor: pointer; transition: border-color var(--transition), background var(--transition); }
+.vf-options label:hover { border-color: var(--color-primary); }
+.vf-options input { display: none; }
+.vf-options input:checked + span { color: var(--color-primary); }
+.vf-options label:has(input:checked) { border-color: var(--color-primary); background: var(--color-primary-100); }
+.vf-options label.is-correct { border-color: var(--color-success); background: var(--color-success-bg); }
+.vf-options label.is-incorrect { border-color: var(--color-danger); background: var(--color-danger-bg); }
+
+.atv-submit-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--border-color); }
+.atv-submit-bar p { font-size: 0.82rem; color: var(--text-muted); }
+
+.result-banner { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: var(--radius-lg); margin-bottom: 20px; }
+.result-banner--success { background: var(--color-success-bg); color: var(--color-success); }
+.result-banner__icon { font-size: 1.6rem; }
+.result-banner__title { font-weight: 700; font-size: 1rem; color: var(--text-primary); }
+.result-banner__sub { font-size: 0.85rem; color: var(--text-secondary); }
